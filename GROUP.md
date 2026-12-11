@@ -83,6 +83,14 @@ exactly what we want for Aiken and North Augusta and exactly wrong here. If it
 ever matters, upstream's `IDEAS.md` has the fix (a per-area `in_rotation`
 flag).
 
+**Aiken is paused (December 2026).** The group currently has no appetite to
+drive to Aiken, so every Aiken place carries `unavailable_until: 2027-06`
+rather than `active: no`. With nothing eligible, Aiken drops out of the draw on
+its own. June 2027 is a date to look again, not a known return. If the feeling
+hasn't changed, push the month out on all of them. When they do come back,
+expect Aiken to come up a lot at first: it has never been visited, so the
+never-visited weighting favours it.
+
 **South Augusta is thin.** Two normal options, and one of them — Sconyers — is
 Thursday to Saturday only. Poll a Monday, Tuesday or Wednesday and the area is
 down to a single restaurant; visit it and South Augusta drops out entirely for

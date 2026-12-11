@@ -652,9 +652,13 @@ restaurants:
     address: 140 Laurens St SW, Aiken, SC 29801
     cuisine: Southern and American
     open_days: Mon Tue Wed Thu Fri Sat Sun
-    notes: Opened April 2026 in the old Electric Eats space, at the Laurens St
+    notes: Paused December 2026 — the group currently has no appetite to
+      visit Aiken. The month is a review date, not a known return; push it
+      out if nothing has changed.
+      Opened April 2026 in the old Electric Eats space, at the Laurens St
       entrance to the Alley. Menu checked August 2026 — prices are fine for us
       despite the "upscale casual" billing.
+    unavailable_until: 2027-06
     active: yes
 
   - id: electric-eats
@@ -672,8 +676,12 @@ restaurants:
     address: 1593 Whiskey Rd, Aiken, SC 29803
     cuisine: Southern
     open_days: Mon Tue Wed Thu Fri Sat
-    notes: Sister to the North Augusta location. Same deal on prices — some
+    notes: Paused December 2026 — the group currently has no appetite to
+      visit Aiken. The month is a review date, not a known return; push it
+      out if nothing has changed.
+      Sister to the North Augusta location. Same deal on prices — some
       expensive items, plenty of cheaper ones.
+    unavailable_until: 2027-06
     active: yes
 
   - id: park-ave-oyster-bar
@@ -683,7 +691,11 @@ restaurants:
     cuisine: Seafood
     open_days: Mon Tue Wed Thu Fri Sat Sun
     category: special
-    notes: Way too expensive for a normal month.
+    notes: Paused December 2026 — the group currently has no appetite to
+      visit Aiken. The month is a review date, not a known return; push it
+      out if nothing has changed.
+      Way too expensive for a normal month.
+    unavailable_until: 2027-06
     active: yes
 
   - id: pizza-joint-aiken
@@ -692,9 +704,13 @@ restaurants:
     address: 125 Richland Ave W, Aiken, SC 29801
     cuisine: Pizza
     open_days: Mon Tue Wed Thu Fri Sat Sun
-    notes: Same chain as the Broad St one in Augusta, which we've already
+    notes: Paused December 2026 — the group currently has no appetite to
+      visit Aiken. The month is a review date, not a known return; push it
+      out if nothing has changed.
+      Same chain as the Broad St one in Augusta, which we've already
       approved. Brick-oven pizza and calzones, $10-20 a head. Open every day,
       though Sunday closes at 7pm.
+    unavailable_until: 2027-06
     active: yes
 
   - id: neon-fig
@@ -704,9 +720,13 @@ restaurants:
     cuisine: Fine dining
     open_days: Mon Tue Wed Thu Fri Sat Sun
     category: special
-    notes: Downtown Aiken, a block from Park Avenue Oyster Bar. Bills itself as
+    notes: Paused December 2026 — the group currently has no appetite to
+      visit Aiken. The month is a review date, not a known return; push it
+      out if nothing has changed.
+      Downtown Aiken, a block from Park Avenue Oyster Bar. Bills itself as
       fine dining, hence the special list. Brunch and lunch 10-3, dinner 5-9.
       Some directory listings claim it's closed Tuesdays with dinner only
       Thursday to Saturday, contradicting its own listing — worth ringing ahead
       before anyone drives over.
+    unavailable_until: 2027-06
     active: yes
